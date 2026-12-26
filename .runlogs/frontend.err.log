@@ -1,0 +1,101 @@
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ⨯ ./components/stock-intelligence-client.tsx
+Error: Failed to read source code from D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\components\stock-intelligence-client.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/stock-intelligence-client.tsx
+ ⨯ ./components/stock-intelligence-client.tsx
+Error: Failed to read source code from D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\components\stock-intelligence-client.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/stock-intelligence-client.tsx
+./app/stock-intelligence/page.tsx
+ ⨯ ./components/stock-intelligence-client.tsx
+Error: Failed to read source code from D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\components\stock-intelligence-client.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/stock-intelligence-client.tsx
+./app/stock-intelligence/page.tsx
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\@tanstack.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/@tanstack' in D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server for build dependencies doesn't lead to expected result 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\@tanstack.js', but to 'Error: Can't resolve './vendor-chunks/@tanstack' in 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/@tanstack (expected D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\@tanstack.js)
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\webpack-runtime.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\webpack-runtime.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\app\_not-found\page.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\app\_not-found\page.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\require.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\load-components.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\utils.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\options.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\options.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\index.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/@swc' in D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server for build dependencies doesn't lead to expected result 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\@swc.js', but to 'Error: Can't resolve './vendor-chunks/@swc' in 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/@swc (expected D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\@swc.js)
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\webpack-runtime.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\webpack-runtime.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\app\_not-found\page.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\app\_not-found\page.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\require.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\load-components.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\utils.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\options.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\options.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\index.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/next' in D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server for build dependencies doesn't lead to expected result 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\next.js', but to 'Error: Can't resolve './vendor-chunks/next' in 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/next (expected D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\vendor-chunks\next.js)
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\webpack-runtime.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\webpack-runtime.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\app\_not-found\page.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\server\app\_not-found\page.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\require.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\require.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\load-components.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\utils.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\utils.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\options.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\options.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\index.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\cache\webpack\server-development\2.pack.gz_' -> 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\cache\webpack\server-development\2.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\cache\webpack\client-development\2.pack.gz_' -> 'D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend\.next\cache\webpack\client-development\2.pack.gz'

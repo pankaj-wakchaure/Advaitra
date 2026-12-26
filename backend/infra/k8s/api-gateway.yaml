@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: advaitra-api-gateway
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: advaitra-api-gateway
+  template:
+    metadata:
+      labels:
+        app: advaitra-api-gateway
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/your-org/advaitra-api:latest
+          ports:
+            - containerPort: 8000
+          env:
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: advaitra-secrets
+                  key: database-url
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef:
+                  name: advaitra-secrets
+                  key: redis-url
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: advaitra-api-gateway
+spec:
+  selector:
+    app: advaitra-api-gateway
+  ports:
+    - port: 80
+      targetPort: 8000

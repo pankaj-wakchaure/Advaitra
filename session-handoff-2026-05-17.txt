@@ -1,0 +1,86 @@
+Advaitra Session Handoff - 2026-05-17
+
+Status
+- Backend Docker stack: working after compose path fixes.
+- Python local setup: working after Python 3.13 dependency compatibility fixes.
+- Frontend install/dev: working after React/Next peer dependency alignment.
+
+What Was Fixed
+1) Docker compose and Dockerfile path issues
+- File: backend/infra/docker/docker-compose.yml
+  - Removed obsolete `version` key.
+  - Updated dockerfile paths to be relative to build context:
+    - infra/docker/Dockerfile.api
+    - infra/docker/Dockerfile.worker
+- Files:
+  - backend/infra/docker/Dockerfile.api
+  - backend/infra/docker/Dockerfile.worker
+  - Updated COPY paths to match context `../../` (= backend):
+    - COPY services/api-gateway/requirements.txt /tmp/requirements.txt
+    - COPY . /app/backend
+
+2) Alembic path issue
+- File: backend/alembic.ini
+  - script_location = %(here)s/db/alembic
+
+3) Python 3.13 requirements compatibility
+- File: backend/requirements.txt
+  - torch:
+    - torch==2.4.1; python_version < "3.13"
+    - torch==2.6.0; python_version >= "3.13"
+  - pandas:
+    - pandas==2.2.3; python_version < "3.13"
+    - pandas==2.3.2; python_version >= "3.13"
+  - numpy:
+    - numpy==2.1.2; python_version < "3.13"
+    - numpy==2.2.6; python_version >= "3.13"
+  - pandas-ta:
+    - pandas-ta==0.3.14b0; python_version < "3.13"
+    - pandas-ta==0.4.71b0; python_version >= "3.13"
+
+4) Frontend dependency alignment
+- File: frontend/package.json
+  - Set React stack compatible with next@15.0.0:
+    - react: ^18.2.0
+    - react-dom: ^18.2.0
+    - @types/react: ^18.3.8
+    - @types/react-dom: ^18.3.0
+
+Current Run Commands
+1. Backend (terminal 1)
+- cd "D:\Pankaj\Learning\Mastery on AI\Advaitra\backend\infra\docker"
+- docker compose up --build
+
+2. Local Python + migrations (terminal 2)
+- cd "D:\Pankaj\Learning\Mastery on AI\Advaitra"
+- .\.venv\Scripts\activate
+- pip install -r requirements.txt
+- python -m alembic -c backend/alembic.ini upgrade head
+
+3. Frontend (terminal 3)
+- cd "D:\Pankaj\Learning\Mastery on AI\Advaitra\frontend"
+- npm install
+- $env:NEXT_PUBLIC_API_BASE="http://localhost:8000/v1"
+- $env:NEXT_PUBLIC_WS_URL="ws://localhost:8000/ws"
+- npm run dev
+- Open http://localhost:3000
+
+Next Steps After Break
+1) Health checks
+- API: http://localhost:8000/v1/health
+- Frontend: http://localhost:3000
+
+2) Functional API smoke tests (PowerShell)
+- Generate signal:
+  Invoke-RestMethod -Method Post -Uri "http://localhost:8000/v1/signals/intraday/generate" -ContentType "application/json" -Body '{"symbol":"RELIANCE","strategy":"momentum_v1"}'
+- Enable auto trading:
+  Invoke-RestMethod -Method Post -Uri "http://localhost:8000/v1/trading/auto/enable" -ContentType "application/json" -Body '{"user_id":"u1","enabled":true,"max_daily_loss":5000,"max_position_size":100000}'
+- Place order:
+  Invoke-RestMethod -Method Post -Uri "http://localhost:8000/v1/orders/place" -ContentType "application/json" -Body '{"user_id":"u1","symbol":"RELIANCE","side":"BUY","qty":1}'
+
+3) Optional improvements
+- Add a dedicated `backend/requirements-py313.txt` to simplify installs.
+- Add a README "Windows local run" section with exact validated commands.
+- Add a small `frontend/.env.local.example` for API/WS URLs.
+
+End of handoff.

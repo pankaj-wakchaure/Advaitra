@@ -1,0 +1,67 @@
+
+> advaitra-frontend@0.1.0 dev
+> next dev --hostname 127.0.0.1
+
+  ▲ Next.js 15.0.0
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+  - Experiments (use with caution):
+    · typedRoutes
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling /stock-intelligence ...
+ ✓ Compiled /stock-intelligence in 5.7s (641 modules)
+ GET /stock-intelligence 200 in 6117ms
+ ✓ Compiled in 552ms (320 modules)
+ ✓ Compiled /stock-intelligence in 251ms (321 modules)
+ GET /stock-intelligence 200 in 551ms
+ GET /stock-intelligence 200 in 75ms
+ GET /stock-intelligence 200 in 128ms
+ ○ Compiling / ...
+ ✓ Compiled / in 9.9s (1373 modules)
+ GET / 200 in 10458ms
+ GET /stock-intelligence 200 in 79ms
+ ✓ Compiled in 1392ms (1373 modules)
+ ✓ Compiled in 801ms (1387 modules)
+ GET /stock-intelligence 200 in 132ms
+ ○ Compiling /_error ...
+ GET /stock-intelligence 500 in 4596ms
+ GET /stock-intelligence 500 in 26ms
+ GET /stock-intelligence 500 in 22ms
+ GET /stock-intelligence 500 in 48ms
+ ✓ Compiled /_not-found in 1633ms (1611 modules)
+ GET /_next/static/webpack/2bed4ace7ffb76be.webpack.hot-update.json 404 in 2113ms
+ GET /stock-intelligence 200 in 466ms
+ ✓ Compiled in 596ms (1608 modules)
+ ✓ Compiled in 781ms (1608 modules)
+ GET /stock-intelligence 200 in 331ms
+ GET /stock-intelligence 200 in 52ms
+ GET /stock-intelligence 200 in 74ms
+ GET / 200 in 542ms
+ GET /stock-intelligence 200 in 67ms
+ ✓ Compiled in 6.3s (1622 modules)
+ GET /stock-intelligence 200 in 252ms
+ GET /stock-intelligence 200 in 270ms
+ ✓ Compiled in 1817ms (1622 modules)
+ GET /stock-intelligence 200 in 41ms
+ GET /stock-intelligence 200 in 67ms
+ GET / 200 in 200ms
+ GET /stock-intelligence 200 in 82ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1117ms (1611 modules)
+ GET /stock-intelligence 404 in 1178ms
+ GET /stock-intelligence 404 in 34ms
+ GET /stock-intelligence 404 in 19ms
+ GET /stock-intelligence 200 in 659ms
+ GET / 404 in 49ms
+ GET / 404 in 16ms
+ GET / 404 in 15ms
+ GET / 404 in 10ms
+ GET / 404 in 10ms
+ GET / 404 in 15ms
+ GET / 404 in 10ms
+ GET /stock-intelligence 200 in 48ms
+ GET /stock-intelligence 200 in 42ms
+ ✓ Compiled in 3.8s (1622 modules)
+ ✓ Compiled in 787ms (1608 modules)

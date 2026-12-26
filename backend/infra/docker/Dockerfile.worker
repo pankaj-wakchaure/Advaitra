@@ -1,0 +1,7 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY services/api-gateway/requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt
+COPY . /app/backend
+WORKDIR /app/backend
+CMD ["celery", "-A", "workers.celery_worker.celery_app", "worker", "-l", "INFO"]

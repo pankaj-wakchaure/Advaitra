@@ -1,0 +1,15 @@
+node_modules
+.next
+.next-local
+out
+dist
+coverage
+.env
+.env.*
+!.env.example
+backend/data/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+alembic.ini
